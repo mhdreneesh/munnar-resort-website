@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Mist & Meadows Resort Munnar</title>
+    <meta name="description" content="Book your luxurious stay at Mist & Meadows Resort, Munnar. Contact us for reservations, inquiries, and special requests.">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Mist&Meadows.</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="experiences.html" class="nav-link">Experiences</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item nav-btn"><a href="rooms.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1596423735880-5c6fa95ebbed?q=80&w=2670&auto=format&fit=crop');">
+        <h1 class="fade-in">Plan Your Perfect Getaway</h1>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="section" style="background-color: var(--bg);">
+        <div class="container contact-container">
+            <!-- Booking Form -->
+            <div class="booking-form fade-in">
+                <h2 style="margin-bottom: 2rem; color: var(--primary);">Reservation Inquiry</h2>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you! Your booking inquiry has been sent to our team.');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="johndoe@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="+91 98765 43210" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Check-in Date</label>
+                            <input type="date" id="checkin" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Check-out Date</label>
+                            <input type="date" id="checkout" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" class="form-control" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6+">6+ Guests (Specify in requests)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+                            <select id="room-type" class="form-control" required>
+                                <option value="">Select Room</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="premium">Premium Suite</option>
+                                <option value="honeymoon">Honeymoon Cottage</option>
+                                <option value="villa">Family Villa</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="requests">Special Requests</label>
+                        <textarea id="requests" class="form-control" placeholder="Need airport transfer? Celebrating an anniversary? Let us know..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Inquiry</button>
+                </form>
+            </div>
+
+            <!-- Contact Info & Map -->
+            <div class="contact-details fade-in" style="transition-delay: 0.2s;">
+                <h2 style="margin-bottom: 2rem; color: var(--primary);">Get in Touch</h2>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Resort Address</h4>
+                            <p style="color: var(--text-light);">Mist & Meadows Resort,<br>Top Station Road,<br>Munnar, Kerala 685612</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p style="color: var(--text-light);">+91 98765 43210<br>+91 4865 230000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p style="color: var(--text-light);">stay@mistandmeadows.in<br>info@mistandmeadows.in</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embedded -->
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15715.36868516139!2d77.0543781!3d10.0881958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0799794d099a6d%3A0x63250e5553c7e0c!2sMunnar%2C%20Kerala!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background-color: var(--bg-alt);">
+        <div class="container">
+            <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+            <div class="faq-section fade-in">
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What are the check-in and check-out times?
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our standard check-in time is 2:00 PM, and check-out is at 11:00 AM. Early check-in or late check-out is subject to availability and may incur an extra charge.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Are pets allowed at the resort?
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we are a pet-friendly resort! However, we request that you inform us at the time of booking so we can allocate a suitable room. A nominal pet cleaning fee applies.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What is your cancellation policy?
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cancellations made 7 days prior to arrival are fully refundable. Cancellations within 7 days of arrival will incur a 50% charge. No-shows will be charged the full amount.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you offer local transport or airport pickup?
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we can arrange airport transfers from Cochin International Airport (approx. 3.5 hrs away). We also offer private cabs for local sightseeing upon request.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Are meals included in the room rate?
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our room rates include a complimentary buffet breakfast. Lunch and dinner can be enjoyed at our on-site restaurant or ordered via room service.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 class="logo">Mist&Meadows.</h3>
+                    <p>Experience the ultimate luxury amidst the serene tea gardens of Munnar.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="rooms.html">Rooms & Suites</a>
+                    <a href="experiences.html">Experiences</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p><i class="fa-solid fa-location-dot" style="margin-right:8px;"></i> Top Station Road, Munnar, Kerala 685612</p>
+                    <p><i class="fa-solid fa-phone" style="margin-right:8px;"></i> +91 98765 43210</p>
+                    <p><i class="fa-solid fa-envelope" style="margin-right:8px;"></i> stay@mistandmeadows.in</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mist & Meadows Resort. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/919876543210" class="floating-btn whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <div class="floating-btn scroll-top" title="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- Main Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

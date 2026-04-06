@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | Mist & Meadows Resort Munnar</title>
+    <meta name="description" content="Explore our luxurious rooms and suites. From Deluxe Rooms to Family Villas, enjoy premium amenities and stunning mountain views.">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Mist&Meadows.</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="experiences.html" class="nav-link">Experiences</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item nav-btn"><a href="rooms.html" class="btn btn-primary">Book Now</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2670&auto=format&fit=crop');">
+        <h1 class="fade-in">Your Perfect Escape Awaits</h1>
+    </section>
+
+    <!-- Rooms List -->
+    <section class="section" style="background-color: var(--bg);">
+        <div class="container">
+            <div class="room-grid">
+                <!-- Room 1 -->
+                <div class="room-card fade-in">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2670&auto=format&fit=crop" alt="Deluxe Room">
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-price">₹6,500 <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 400;">/ night</span></p>
+                        <div class="room-amenities">
+                            <span><i class="fa-solid fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fa-solid fa-snowflake"></i> AC</span>
+                            <span><i class="fa-solid fa-mountain-sun"></i> Mountain View</span>
+                        </div>
+                        <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">Cozy and elegant, perfect for couples looking for a serene getaway amidst nature.</p>
+                        <button class="btn btn-outline view-detail-btn" data-target="modal-deluxe" style="color: var(--primary); border-color: var(--primary); width: 100%;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2670&auto=format&fit=crop" alt="Premium Suite">
+                    </div>
+                    <div class="room-content">
+                        <h3>Premium Suite</h3>
+                        <p class="room-price">₹9,500 <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 400;">/ night</span></p>
+                        <div class="room-amenities">
+                            <span><i class="fa-solid fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fa-solid fa-bath"></i> Bathtub</span>
+                            <span><i class="fa-solid fa-binoculars"></i> Valley View</span>
+                        </div>
+                        <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">Experience expansive luxury with a private balcony offering undisturbed views of the mist.</p>
+                        <button class="btn btn-outline view-detail-btn" data-target="modal-premium" style="color: var(--primary); border-color: var(--primary); width: 100%;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1542314831-c533f56ce263?q=80&w=2574&auto=format&fit=crop" alt="Honeymoon Cottage">
+                    </div>
+                    <div class="room-content">
+                        <h3>Honeymoon Cottage</h3>
+                        <p class="room-price">₹12,000 <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 400;">/ night</span></p>
+                        <div class="room-amenities">
+                            <span><i class="fa-solid fa-bed"></i> King Bed</span>
+                            <span><i class="fa-solid fa-fire"></i> Fireplace</span>
+                            <span><i class="fa-solid fa-mug-hot"></i> Coffee Setup</span>
+                        </div>
+                        <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">A secluded, romantic haven designed specifically for couples seeking privacy and luxury.</p>
+                        <button class="btn btn-outline view-detail-btn" data-target="modal-honeymoon" style="color: var(--primary); border-color: var(--primary); width: 100%;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2670&auto=format&fit=crop" alt="Family Villa">
+                    </div>
+                    <div class="room-content">
+                        <h3>Family Villa</h3>
+                        <p class="room-price">₹15,000 <span style="font-size: 0.9rem; color: var(--text-light); font-weight: 400;">/ night</span></p>
+                        <div class="room-amenities">
+                            <span><i class="fa-solid fa-users"></i> Sleeps 4</span>
+                            <span><i class="fa-solid fa-house"></i> 2 Bedrooms</span>
+                            <span><i class="fa-solid fa-tv"></i> Smart TV</span>
+                        </div>
+                        <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">Spacious modern villa with multiple bedrooms, a living area, and private outdoor seating.</p>
+                        <button class="btn btn-outline view-detail-btn" data-target="modal-family" style="color: var(--primary); border-color: var(--primary); width: 100%;">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inclusion Banner -->
+    <section class="whats-included fade-in">
+        <div class="container">
+            <h2>What's Included With Every Stay</h2>
+            <div class="inclusion-grid">
+                <div class="inclusion-item">
+                    <i class="fa-solid fa-mug-saucer"></i>
+                    <h4>Complimentary Breakfast</h4>
+                </div>
+                <div class="inclusion-item">
+                    <i class="fa-solid fa-van-shuttle"></i>
+                    <h4>Airport Transfer (Booked >3 nights)</h4>
+                </div>
+                <div class="inclusion-item">
+                    <i class="fa-solid fa-martini-glass-citrus"></i>
+                    <h4>Welcome Drink</h4>
+                </div>
+                <div class="inclusion-item">
+                    <i class="fa-solid fa-fire"></i>
+                    <h4>Evening Bonfire</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 class="logo">Mist&Meadows.</h3>
+                    <p>Experience the ultimate luxury amidst the serene tea gardens of Munnar.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="rooms.html">Rooms & Suites</a>
+                    <a href="experiences.html">Experiences</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p><i class="fa-solid fa-location-dot" style="margin-right:8px;"></i> Top Station Road, Munnar, Kerala 685612</p>
+                    <p><i class="fa-solid fa-phone" style="margin-right:8px;"></i> +91 98765 43210</p>
+                    <p><i class="fa-solid fa-envelope" style="margin-right:8px;"></i> stay@mistandmeadows.in</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mist & Meadows Resort. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Deluxe Room -->
+    <div class="modal" id="modal-deluxe">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="margin-bottom: 1rem;">Deluxe Room Details</h2>
+            <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> King Size Bed</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Air Conditioning/Heating</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> En-suite Bathroom</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Premium Toiletries</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Mini Fridge</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Room Service (24/7)</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Book This Room</a>
+        </div>
+    </div>
+
+    <!-- Premium Suite -->
+    <div class="modal" id="modal-premium">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="margin-bottom: 1rem;">Premium Suite Details</h2>
+            <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> King Size Bed & Sofa</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Private Balcony</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Luxury Bathtub</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Espresso Machine</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> High-Speed WiFi</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Smart TV with Netflix</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Book This Suite</a>
+        </div>
+    </div>
+
+    <!-- Honeymoon Cottage -->
+    <div class="modal" id="modal-honeymoon">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="margin-bottom: 1rem;">Honeymoon Cottage Details</h2>
+            <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Romantic Canopy Bed</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Indoor Fireplace</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Jacuzzi</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Welcome Fruit Basket</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Secluded Location</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Ambient Lighting</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Book This Cottage</a>
+        </div>
+    </div>
+
+    <!-- Family Villa -->
+    <div class="modal" id="modal-family">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="margin-bottom: 1rem;">Family Villa Details</h2>
+            <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> 2 Large Bedrooms</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Spacious Living Area</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Dining Table</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> 2 Bathrooms</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Board Games & Console</li>
+                <li><i class="fa-solid fa-check" style="color: var(--accent); margin-right: 8px;"></i> Private Garden Setup</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Book This Villa</a>
+        </div>
+    </div>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/919876543210" class="floating-btn whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <div class="floating-btn scroll-top" title="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <!-- Main Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
